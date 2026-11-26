@@ -39,7 +39,9 @@ def install_cmd(tool):
     if tool.get("install"):
         return tool["install"]
     if tool.get("pkg"):
-        return f"sudo pacman -S --needed {shlex.quote(tool['pkg'])}"
+        # -Syu : la liste des paquets du système peut dater de l'installation ; sans mise à
+        # jour, pacman cherche d'anciennes versions déjà retirées des miroirs (erreur 404)
+        return f"sudo pacman -Syu --needed {shlex.quote(tool['pkg'])}"
     return None
 
 
