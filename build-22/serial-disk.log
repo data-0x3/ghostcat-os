@@ -1,27 +1,149 @@
-[2J[001;001H[=3h[2J[001;001H[2J[001;001H[8;056;240t[2J[001;001H[2J[001;001H[=3h[2J[001;001H[2J[001;001H[8;042;160t[2J[001;001HBdsDxe: failed to load Boot0009 "GhostCat" from HD(2,GPT,1B3B9C53-08D2-460E-B5EA-AF9C5C1EC8A4,0x1000,0x200000)/\EFI\GhostCat\grubx64.efi: Not Found
-BdsDxe: failed to load Boot0003 "UEFI Misc Device" from PciRoot(0x0)/Pci(0x5,0x0): Not Found
+[2J[001;001H[=3h[2J[001;001H[2J[001;001H[8;056;240t[2J[001;001H[2J[001;001H[=3h[2J[001;001H[2J[001;001H[8;042;160t[2J[001;001HBdsDxe: loading Boot0009 "GhostCat" from HD(2,GPT,CB1F946B-A3E1-44D5-9A4C-63E1547846AE,0x1000,0x200000)/\EFI\GhostCat\grubx64.efi
+BdsDxe: starting Boot0009 "GhostCat" from HD(2,GPT,CB1F946B-A3E1-44D5-9A4C-63E1547846AE,0x1000,0x200000)/\EFI\GhostCat\grubx64.efi
+[!p]104\[0m[?7h[1G[0J7[32766;32766H[6n8[!p]104\[0m[?7h[1G[0J7[32766;32766H[6n8]3008;start=9d68ec961b35431487818cf4e1af2b18;user=root;hostname=ghostcat;machineid=0e43ec74b2074caca9f41626890e5faf;bootid=9d661f3d10054a118ee9e92f9d6dd638;pid=1013;pidfdid=4537;comm=(agetty);servicename=serial-getty@ttyS0.service;invocationid=dba359200a7a41c39337381e50483932;type=service\P+q6E616D65\
+[1mGhostCat OS[0m 7.3.5-arch1-1 (ttyS0)
 
->>Start PXE over IPv4.
-  PXE-E16: No valid offer received.
-BdsDxe: failed to load Boot0004 "UEFI PXEv4 (MAC:525400123456)" from PciRoot(0x0)/Pci(0x4,0x0)/MAC(525400123456,0x1)/IPv4(0.0.0.0,0x0,DHCP,0.0.0.0,0.0.0.0,0.0.0.0): Not Found
+ghostcat login: 
+ghostcat login: 
+ghostcat login: ghost0
+Mot de passe : 
 
->>Start PXE over IPv6.
-  PXE-E16: No valid offer received.
-BdsDxe: failed to load Boot0005 "UEFI PXEv6 (MAC:525400123456)" from PciRoot(0x0)/Pci(0x4,0x0)/MAC(525400123456,0x1)/IPv6(0000:0000:0000:0000:0000:0000:0000:0000,0x0,Static,0000:0000:0000:0000:0000:0000:0000:0000,0x40,0000:0000:0000:0000:0000:0000:0000:0000): Not Found
+  GhostCat OS — Cybersecurity Edition
+  developed by 0x3 · https://t.me/data0x3
 
->>Start HTTP Boot over IPv4.....
-  Error: Could not retrieve NBP file size from HTTP server.
+]3008;start=49d5722d2e904b6b887c1852d606e56d;user=root;hostname=ghostcat;machineid=0e43ec74b2074caca9f41626890e5faf;bootid=9d661f3d10054a118ee9e92f9d6dd638;pid=1013;pidfdid=4537;comm=login;targetuser=ghost0;sessionid=5;type=session\[m                          [m[1;37m  GhostCat OS — Cybersecurity Edition[0m[m
+[1m[37m      /\_________/\[m       [m[90m  developed by 0x3 · https://t.me/data0x3[0m[m
+[1m[37m     |             |[m      
+[1m[37m     |  (o)   (o)  |[m      [m[1m[37m  user[m[m ▸ [m[1m[37mghost0[m@[1m[37mghostcat[m
+[1m[37m   ==|             |==[m    [m[1m[37m  os  [m[m ▸ [mGhostCat OS 2026.11 (Phantom) x86_64
+[1m[37m   ==|             |==[m    [m[1m[37m  krnl[m[m ▸ [mLinux 7.3.5-arch1-1
+[1m[37m     |             |[m      [m[1m[37m  up  [m[m ▸ [m3 mins
+[1m[37m     \/\/\/\/\/\/\/[m       [m[1m[37m  pkgs[m[m ▸ [m1405 (pacman)
+[1m[37m        ) | | ([m           [m[1m[37m  de  [m[m ▸ [mGNOME 51.1
+[1m[37m        ' ' ' '[m           [m[1m[37m  term[m[m ▸ [mvt220
+[1m[37m  [m                        [m[1m[37m  cpu [m[m ▸ [mAMD EPYC 9V74 80-Core (2) @ 2.60 GHz
+                          [m[1m[37m  mem [m[m ▸ [m1.03 GiB / 5.77 GiB ([32m18%[m)
+                          
+[m]3008;start=ed831127-0d56-462e-9e0c-216d816d9cdc;type=shell;machineid=0e43ec74b2074caca9f41626890e5faf;user=ghost0;hostname=ghostcat;bootid=9d661f3d-1005-4a11-8ee9-e92f9d6dd638;pid=2496;cwd=/home/ghost0\[?2004h[1;37mghost0@ghostcat[0m [90m~[0m $ export PS1='GC\$ ' TERM=dumb; stty cols 200
+[?2004l]3008;start=3f8926a7-4dfe-45c5-9e5d-27de0c191e17;type=command;machineid=0e43ec74b2074caca9f41626890e5faf;user=ghost0;hostname=ghostcat;bootid=9d661f3d-1005-4a11-8ee9-e92f9d6dd638;pid=2496;cwd=/home/ghost0\]3008;end=3f8926a7-4dfe-45c5-9e5d-27de0c191e17;exit=success\]3008;start=ed831127-0d56-462e-9e0c-216d816d9cdc;type=shell;machineid=0e43ec74b2074caca9f41626890e5faf;user=ghost0;hostname=ghostcat;bootid=9d661f3d-1005-4a11-8ee9-e92f9d6dd638;pid=2496;cwd=/home/ghost0\GC$ export DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/$(id -u)/bus
+]3008;start=72ffba40-b0ca-44e8-b8c3-c468c047e558;type=command;machineid=0e43ec74b2074caca9f41626890e5faf;user=ghost0;hostname=ghostcat;bootid=9d661f3d-1005-4a11-8ee9-e92f9d6dd638;pid=2496;cwd=/home/ghost0\]3008;end=72ffba40-b0ca-44e8-b8c3-c468c047e558;exit=success\]3008;start=ed831127-0d56-462e-9e0c-216d816d9cdc;type=shell;machineid=0e43ec74b2074caca9f41626890e5faf;user=ghost0;hostname=ghostcat;bootid=9d661f3d-1005-4a11-8ee9-e92f9d6dd638;pid=2496;cwd=/home/ghost0\GC$ gsettings set org.gnome.desktop.session idle-delay 0; gsettings set org.gnome.desktop.screensaver lock-enabled false
+]3008;start=0bb09eff-1e19-4d5e-b6e1-8f85eba82e80;type=command;machineid=0e43ec74b2074caca9f41626890e5faf;user=ghost0;hostname=ghostcat;bootid=9d661f3d-1005-4a11-8ee9-e92f9d6dd638;pid=2496;cwd=/home/ghost0\]3008;end=0bb09eff-1e19-4d5e-b6e1-8f85eba82e80;exit=success\]3008;start=ed831127-0d56-462e-9e0c-216d816d9cdc;type=shell;machineid=0e43ec74b2074caca9f41626890e5faf;user=ghost0;hostname=ghostcat;bootid=9d661f3d-1005-4a11-8ee9-e92f9d6dd638;pid=2496;cwd=/home/ghost0\GC$ echo AVANT; pacman -Q ghostcat-hub
+]3008;start=0865adb4-2a0b-4acc-a41a-8ebeeb61b306;type=command;machineid=0e43ec74b2074caca9f41626890e5faf;user=ghost0;hostname=ghostcat;bootid=9d661f3d-1005-4a11-8ee9-e92f9d6dd638;pid=2496;cwd=/home/ghost0\AVANT
+[?25lghostcat-hub 2026.11.17.44-1
+[?25h]3008;end=0865adb4-2a0b-4acc-a41a-8ebeeb61b306;exit=success\]3008;start=ed831127-0d56-462e-9e0c-216d816d9cdc;type=shell;machineid=0e43ec74b2074caca9f41626890e5faf;user=ghost0;hostname=ghostcat;bootid=9d661f3d-1005-4a11-8ee9-e92f9d6dd638;pid=2496;cwd=/home/ghost0\GC$ sudo -v
+]3008;start=8ccb0993-3292-4f42-b249-acd98f98bd76;type=command;machineid=0e43ec74b2074caca9f41626890e5faf;user=ghost0;hostname=ghostcat;bootid=9d661f3d-1005-4a11-8ee9-e92f9d6dd638;pid=2496;cwd=/home/ghost0\
+Nous espérons que vous avez reçu de votre administrateur système local
+les consignes traditionnelles. Généralement, elles se concentrent sur ces trois éléments :
 
-  Error: Server response timeout.
-BdsDxe: failed to load Boot0006 "UEFI HTTPv4 (MAC:525400123456)" from PciRoot(0x0)/Pci(0x4,0x0)/MAC(525400123456,0x1)/IPv4(0.0.0.0,0x0,DHCP,0.0.0.0,0.0.0.0,0.0.0.0)/Uri(): Not Found
+    #1) Respectez la vie privée des autres.
+    #2) Réfléchissez avant d'utiliser le clavier.
+    #3) De grands pouvoirs confèrent de grandes responsabilités.
 
->>Start HTTP Boot over IPv6.
-  Error: Could not retrieve NBP file size from HTTP server.
+Pour des raisons de sécurité, le mot de passe que vous tapez ne sera pas visible.
 
-  Error: Unexpected network error.
-BdsDxe: failed to load Boot0007 "UEFI HTTPv6 (MAC:525400123456)" from PciRoot(0x0)/Pci(0x4,0x0)/MAC(525400123456,0x1)/IPv6(0000:0000:0000:0000:0000:0000:0000:0000,0x0,Static,0000:0000:0000:0000:0000:0000:0000:0000,0x40,0000:0000:0000:0000:0000:0000:0000:0000)/Uri(): Not Found
-BdsDxe: No bootable option or device was found.
-BdsDxe: Press any key to enter the Boot Manager Menu.
-BdsDxe: loading Boot0000 "BootManagerMenuApp" from Fv(7CB8BDC9-F8EB-4F34-AAEA-3EE4AF6516A1)/FvFile(EEC25BDC-67F2-4D95-B1D5-F81B2039D11D)
-BdsDxe: starting Boot0000 "BootManagerMenuApp" from Fv(7CB8BDC9-F8EB-4F34-AAEA-3EE4AF6516A1)/FvFile(EEC25BDC-67F2-4D95-B1D5-F81B2039D11D)
-[2J[001;001H[1m[37m[44m[014;062H┌[014;063H─[014;064H─[014;065H─[014;066H─[014;067H─[014;068H─[014;069H─[014;070H─[014;071H─[014;072H─[014;073H─[014;074H─[014;075H─[014;076H─[014;077H─[014;078H─[014;079H─[014;080H─[014;081H─[014;082H─[014;083H─[014;084H─[014;085H─[014;086H─[014;087H─[014;088H─[014;089H─[014;090H─[014;091H─[014;092H─[014;093H─[014;094H─[014;095H─[014;096H─[014;097H─[014;098H─[014;099H┐[015;062H│[015;063H                                    [015;099H│[016;062H├[016;063H─[016;064H─[016;065H─[016;066H─[016;067H─[016;068H─[016;069H─[016;070H─[016;071H─[016;072H─[016;073H─[016;074H─[016;075H─[016;076H─[016;077H─[016;078H─[016;079H─[016;080H─[016;081H─[016;082H─[016;083H─[016;084H─[016;085H─[016;086H─[016;087H─[016;088H─[016;089H─[016;090H─[016;091H─[016;092H─[016;093H─[016;094H─[016;095H─[016;096H─[016;097H─[016;098H─[016;099H┤[017;062H│[017;063H                                    [017;099H│[018;062H│[018;063H                                    [018;099H│[019;062H│[019;063H                                    [019;099H│[020;062H│[020;063H                                    [020;099H│[021;062H│[021;063H                                    [021;099H│[022;062H│[022;063H                                    [022;099H│[023;062H│[023;063H                                    [023;099H│[024;062H│[024;063H                                    [024;099H│[025;062H├[025;063H─[025;064H─[025;065H─[025;066H─[025;067H─[025;068H─[025;069H─[025;070H─[025;071H─[025;072H─[025;073H─[025;074H─[025;075H─[025;076H─[025;077H─[025;078H─[025;079H─[025;080H─[025;081H─[025;082H─[025;083H─[025;084H─[025;085H─[025;086H─[025;087H─[025;088H─[025;089H─[025;090H─[025;091H─[025;092H─[025;093H─[025;094H─[025;095H─[025;096H─[025;097H─[025;098H─[025;099H┤[026;062H│[026;063H                                    [026;099H│[027;062H│[027;063H                                    [027;099H│[028;062H│[028;063H                                    [028;099H│[029;062H└[029;063H─[029;064H─[029;065H─[029;066H─[029;067H─[029;068H─[029;069H─[029;070H─[029;071H─[029;072H─[029;073H─[029;074H─[029;075H─[029;076H─[029;077H─[029;078H─[029;079H─[029;080H─[029;081H─[029;082H─[029;083H─[029;084H─[029;085H─[029;086H─[029;087H─[029;088H─[029;089H─[029;090H─[029;091H─[029;092H─[029;093H─[029;094H─[029;095H─[029;096H─[029;097H─[029;098H─[029;099H┘[015;068HPlease select boot device:[017;063HGhostCat[018;063HEFI Firmware Setup[019;063HUEFI Misc Device[020;063HUEFI PXEv4 (MAC:525400123456)[021;063HUEFI PXEv6 (MAC:525400123456)[022;063HUEFI HTTPv4 (MAC:525400123456)[023;063HUEFI HTTPv6 (MAC:525400123456)[024;063HEFI Internal Shell[026;068H↑ and ↓ to move selection[027;067HENTER to select boot device[028;075HESC to exit[0m[37m[40m[1m[37m[40m[017;063HGhostCat[0m[37m[40m
+[sudo] Mot de passe de ghost0 : 
+]3008;end=8ccb0993-3292-4f42-b249-acd98f98bd76;exit=success\]3008;start=ed831127-0d56-462e-9e0c-216d816d9cdc;type=shell;machineid=0e43ec74b2074caca9f41626890e5faf;user=ghost0;hostname=ghostcat;bootid=9d661f3d-1005-4a11-8ee9-e92f9d6dd638;pid=2496;cwd=/home/ghost0\GC$ echo 'ghost0 ALL=(ALL) NOPASSWD: ALL' | sudo tee /etc/sudoers.d/99-vm-test >/dev/null
+]3008;start=e240337b-c5dd-41af-87ee-d75752960f56;type=command;machineid=0e43ec74b2074caca9f41626890e5faf;user=ghost0;hostname=ghostcat;bootid=9d661f3d-1005-4a11-8ee9-e92f9d6dd638;pid=2496;cwd=/home/ghost0\]3008;end=e240337b-c5dd-41af-87ee-d75752960f56;exit=success\]3008;start=ed831127-0d56-462e-9e0c-216d816d9cdc;type=shell;machineid=0e43ec74b2074caca9f41626890e5faf;user=ghost0;hostname=ghostcat;bootid=9d661f3d-1005-4a11-8ee9-e92f9d6dd638;pid=2496;cwd=/home/ghost0\GC$ P0=$(pgrep -u ghost0 -x gnome-shell | head -1); echo SHELL-$P0
+]3008;start=92181e47-afe9-4945-9be8-6501818983fe;type=command;machineid=0e43ec74b2074caca9f41626890e5faf;user=ghost0;hostname=ghostcat;bootid=9d661f3d-1005-4a11-8ee9-e92f9d6dd638;pid=2496;cwd=/home/ghost0\SHELL-1504
+]3008;end=92181e47-afe9-4945-9be8-6501818983fe;exit=success\]3008;start=ed831127-0d56-462e-9e0c-216d816d9cdc;type=shell;machineid=0e43ec74b2074caca9f41626890e5faf;user=ghost0;hostname=ghostcat;bootid=9d661f3d-1005-4a11-8ee9-e92f9d6dd638;pid=2496;cwd=/home/ghost0\GC$ <T-DU-MIROIR $u"; }; done; [ $bad = 0 ] && echo "OUTIL $p ok ($(echo "$out" | grep -c '://') fichiers)"; fi; done; echo OUTILS-''FIN
+]3008;start=82e628f3-f505-4387-85d2-94813981fcd2;type=command;machineid=0e43ec74b2074caca9f41626890e5faf;user=ghost0;hostname=ghostcat;bootid=9d661f3d-1005-4a11-8ee9-e92f9d6dd638;pid=2496;cwd=/home/ghost0\OUTIL amass ok (1 fichiers)
+OUTIL subfinder ok (1 fichiers)
+OUTIL burpsuite ok (0 fichiers)
+OUTIL zaproxy ok (0 fichiers)
+OUTIL nuclei ok (0 fichiers)
+OUTIL metasploit ok (0 fichiers)
+OUTIL netexec ok (1 fichiers)
+OUTIL bloodhound ok (0 fichiers)
+OUTIL kismet ok (0 fichiers)
+OUTIL ghidra ok (0 fichiers)
+OUTIL suricata ok (5 fichiers)
+OUTIL zeek ok (4 fichiers)
+OUTIL volatility3 ok (0 fichiers)
+OUTIL autopsy ok (3 fichiers)
+OUTIL chainsaw ok (1 fichiers)
+OUTIL trivy ok (0 fichiers)
+OUTILS-FIN
+]3008;end=82e628f3-f505-4387-85d2-94813981fcd2;exit=success\]3008;start=ed831127-0d56-462e-9e0c-216d816d9cdc;type=shell;machineid=0e43ec74b2074caca9f41626890e5faf;user=ghost0;hostname=ghostcat;bootid=9d661f3d-1005-4a11-8ee9-e92f9d6dd638;pid=2496;cwd=/home/ghost0\GC$ systemd-run --user --unit=kgxtest kgx --title test -- bash -lc 'echo ok > /tmp/kgx-ok; sleep 3'; sleep 8; cat /tmp/kgx-ok 2>&1 | sed 's/^/KGX-/'; which gnome-terminal kgx xterm
+]3008;start=5814a704-23ba-46e6-aeb6-a5ec9d738fdb;type=command;machineid=0e43ec74b2074caca9f41626890e5faf;user=ghost0;hostname=ghostcat;bootid=9d661f3d-1005-4a11-8ee9-e92f9d6dd638;pid=2496;cwd=/home/ghost0\Running as unit: kgxtest.service; invocation ID: 99cd12e875e04c5195beb34f71be455d
+KGX-ok
+/usr/bin/gnome-terminal
+/usr/bin/kgx
+which: no xterm in (/usr/local/sbin:/usr/local/bin:/usr/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl:/usr/lib/rustup/bin)
+]3008;end=5814a704-23ba-46e6-aeb6-a5ec9d738fdb;exit=failure;status=1\]3008;start=ed831127-0d56-462e-9e0c-216d816d9cdc;type=shell;machineid=0e43ec74b2074caca9f41626890e5faf;user=ghost0;hostname=ghostcat;bootid=9d661f3d-1005-4a11-8ee9-e92f9d6dd638;pid=2496;cwd=/home/ghost0\GC$ ls /usr/share/libalpm/hooks /etc/pacman.d/hooks 2>/dev/null | grep -i dconf | sed 's/^/HOOK-/'; stat -c 'DCONF-AVANT %Y %n' /etc/dconf/db/local /etc/dconf/db/gdm
+]3008;start=f90e0243-5c38-40de-a7e7-49440d8cbb6e;type=command;machineid=0e43ec74b2074caca9f41626890e5faf;user=ghost0;hostname=ghostcat;bootid=9d661f3d-1005-4a11-8ee9-e92f9d6dd638;pid=2496;cwd=/home/ghost0\HOOK-dconf-update.hook
+HOOK-11-glibc-ldconfig.hook
+HOOK-11-glibc-remove-ldconfig-cache.hook
+HOOK-dconf-update.hook
+DCONF-AVANT 1795732704 /etc/dconf/db/local
+DCONF-AVANT 1795732704 /etc/dconf/db/gdm
+]3008;end=f90e0243-5c38-40de-a7e7-49440d8cbb6e;exit=success\]3008;start=ed831127-0d56-462e-9e0c-216d816d9cdc;type=shell;machineid=0e43ec74b2074caca9f41626890e5faf;user=ghost0;hostname=ghostcat;bootid=9d661f3d-1005-4a11-8ee9-e92f9d6dd638;pid=2496;cwd=/home/ghost0\GC$ yes o | ghostcat-update 2>&1 | tail -n 40; sleep 25; p=$(pgrep -u ghost0 -x gnome-shell | head -1); if [ "$p" = "$P0" ]; then echo ETAPE-01-''TENU; else echo ETAPE-01-''TOMBE; fi
+]3008;start=01958acd-fb58-4168-ac69-baed6a2b3fcd;type=command;machineid=0e43ec74b2074caca9f41626890e5faf;user=ghost0;hostname=ghostcat;bootid=9d661f3d-1005-4a11-8ee9-e92f9d6dd638;pid=2496;cwd=/home/ghost0\  -> -k /boot/vmlinuz-linux -g /boot/initramfs-linux.img
+==> Starting build: '7.3.6-arch1-1'
+  -> Running build hook: [base]
+  -> Running build hook: [systemd]
+  -> Running build hook: [plymouth]
+  -> Running build hook: [microcode]
+  -> Running build hook: [modconf]
+  -> Running build hook: [kms]
+==> WARNING: Possibly missing firmware for module: 'ast'
+  -> Running build hook: [keyboard]
+==> WARNING: Possibly missing firmware for module: 'xhci_pci_renesas'
+  -> Running build hook: [sd-vconsole]
+  -> Running build hook: [block]
+==> WARNING: Possibly missing firmware for module: 'aic94xx'
+==> WARNING: Possibly missing firmware for module: 'bfa'
+==> WARNING: Possibly missing firmware for module: 'qed'
+==> WARNING: Possibly missing firmware for module: 'qla1280'
+==> WARNING: Possibly missing firmware for module: 'qla2xxx'
+==> WARNING: Possibly missing firmware for module: 'wd719x'
+  -> Running build hook: [sd-encrypt]
+==> WARNING: Possibly missing firmware for module: 'qat_6xxx'
+  -> Running build hook: [filesystems]
+==> Generating module dependencies
+==> Creating zstd-compressed initcpio image: '/boot/initramfs-linux.img'
+  -> Early uncompressed CPIO image generation successful
+==> Initcpio image generation successful
+(12/21) Reloading system bus configuration...
+(13/21) Updating system dconf databases...
+(14/21) Checking for old perl modules...
+(15/21) Compiling GSettings XML schema files...
+(16/21) Updating GTK 3 input method module cache...
+(17/21) Updating icon theme caches...
+(18/21) Updating GTK4 module cache...
+(19/21) Updating the info directory file...
+(20/21) Updating the desktop file MIME type cache...
+(21/21) Performing snapper post snapshots for the following configurations...
+==> root: 5
+[32m[  OK  ][0m système à jour
+[32m[  OK  ][0m applications Flatpak
+[33m[ INFO ][0m nouveau noyau installé : redémarre quand tu peux
+ETAPE-01-TENU
+]3008;end=01958acd-fb58-4168-ac69-baed6a2b3fcd;exit=success\]3008;start=ed831127-0d56-462e-9e0c-216d816d9cdc;type=shell;machineid=0e43ec74b2074caca9f41626890e5faf;user=ghost0;hostname=ghostcat;bootid=9d661f3d-1005-4a11-8ee9-e92f9d6dd638;pid=2496;cwd=/home/ghost0\GC$ stat -c 'DCONF-APRES %Y %n' /etc/dconf/db/local /etc/dconf/db/gdm
+]3008;start=121c953d-b9d8-4f76-be2b-956e5fbd19e5;type=command;machineid=0e43ec74b2074caca9f41626890e5faf;user=ghost0;hostname=ghostcat;bootid=9d661f3d-1005-4a11-8ee9-e92f9d6dd638;pid=2496;cwd=/home/ghost0\DCONF-APRES 1795733237 /etc/dconf/db/local
+DCONF-APRES 1795733237 /etc/dconf/db/gdm
+]3008;end=121c953d-b9d8-4f76-be2b-956e5fbd19e5;exit=success\]3008;start=ed831127-0d56-462e-9e0c-216d816d9cdc;type=shell;machineid=0e43ec74b2074caca9f41626890e5faf;user=ghost0;hostname=ghostcat;bootid=9d661f3d-1005-4a11-8ee9-e92f9d6dd638;pid=2496;cwd=/home/ghost0\GC$ echo APRES; pacman -Q ghostcat-hub; ls -la /usr/lib/ghostcat/hub/dev; echo LISTE-''OK
+]3008;start=e9dec8f8-2d3a-403c-8355-ba1e771665a0;type=command;machineid=0e43ec74b2074caca9f41626890e5faf;user=ghost0;hostname=ghostcat;bootid=9d661f3d-1005-4a11-8ee9-e92f9d6dd638;pid=2496;cwd=/home/ghost0\APRES
+[?25lghostcat-hub 2026.11.17.44-1
+[?25htotal 3756
+drwxr-xr-x 1 root root      40 19 nov.  18:34 [0m[01;34m.[0m
+drwxr-xr-x 1 root root     122 19 nov.  18:34 [01;34m..[0m
+-rw-r--r-- 1 root root 1739024 17 nov.  11:12 avatar.gif
+-rw-r--r-- 1 root root 2102239 17 nov.  11:12 banner.gif
+LISTE-OK
+]3008;end=e9dec8f8-2d3a-403c-8355-ba1e771665a0;exit=success\]3008;start=ed831127-0d56-462e-9e0c-216d816d9cdc;type=shell;machineid=0e43ec74b2074caca9f41626890e5faf;user=ghost0;hostname=ghostcat;bootid=9d661f3d-1005-4a11-8ee9-e92f9d6dd638;pid=2496;cwd=/home/ghost0\GC$ pkill -f ghostcat_hub.py; sleep 2; systemd-run --user --unit=hub1 /usr/bin/ghostcat-hub ; echo HUB-''LANCE-hub1
+]3008;start=398432a9-f575-4e1c-a392-57a6b474113f;type=command;machineid=0e43ec74b2074caca9f41626890e5faf;user=ghost0;hostname=ghostcat;bootid=9d661f3d-1005-4a11-8ee9-e92f9d6dd638;pid=2496;cwd=/home/ghost0\Running as unit: hub1.service; invocation ID: abf2a4ba99844460987a890b213710ff
+HUB-LANCE-hub1
+]3008;end=398432a9-f575-4e1c-a392-57a6b474113f;exit=success\]3008;start=ed831127-0d56-462e-9e0c-216d816d9cdc;type=shell;machineid=0e43ec74b2074caca9f41626890e5faf;user=ghost0;hostname=ghostcat;bootid=9d661f3d-1005-4a11-8ee9-e92f9d6dd638;pid=2496;cwd=/home/ghost0\GC$ pkill -f ghostcat_hub.py; sleep 2; systemd-run --user --unit=hub2 /usr/bin/ghostcat-hub --view=red; echo HUB-''LANCE-hub2
+]3008;start=0a36449e-01a8-4a2e-bdfb-cc80ccd343b0;type=command;machineid=0e43ec74b2074caca9f41626890e5faf;user=ghost0;hostname=ghostcat;bootid=9d661f3d-1005-4a11-8ee9-e92f9d6dd638;pid=2496;cwd=/home/ghost0\Running as unit: hub2.service; invocation ID: ea2f85726bef405ea7aa555b7709d269
+HUB-LANCE-hub2
+]3008;end=0a36449e-01a8-4a2e-bdfb-cc80ccd343b0;exit=success\]3008;start=ed831127-0d56-462e-9e0c-216d816d9cdc;type=shell;machineid=0e43ec74b2074caca9f41626890e5faf;user=ghost0;hostname=ghostcat;bootid=9d661f3d-1005-4a11-8ee9-e92f9d6dd638;pid=2496;cwd=/home/ghost0\GC$ pkill -f ghostcat_hub.py; sleep 2; systemd-run --user --unit=hub3 /usr/bin/ghostcat-hub --view=dev; echo HUB-''LANCE-hub3
+]3008;start=f93f69f5-9e85-4d48-a22f-3d2b9c0047b9;type=command;machineid=0e43ec74b2074caca9f41626890e5faf;user=ghost0;hostname=ghostcat;bootid=9d661f3d-1005-4a11-8ee9-e92f9d6dd638;pid=2496;cwd=/home/ghost0\Running as unit: hub3.service; invocation ID: a96906c563f043a99c36b75ff2d6d950
+HUB-LANCE-hub3
+]3008;end=f93f69f5-9e85-4d48-a22f-3d2b9c0047b9;exit=success\]3008;start=ed831127-0d56-462e-9e0c-216d816d9cdc;type=shell;machineid=0e43ec74b2074caca9f41626890e5faf;user=ghost0;hostname=ghostcat;bootid=9d661f3d-1005-4a11-8ee9-e92f9d6dd638;pid=2496;cwd=/home/ghost0\GC$ journalctl --user -u hub1 -u hub2 -u hub3 --no-pager | grep -v MESA | tail -n 30; echo JOURNAL-''OK
+]3008;start=d240a47b-3ab5-4193-a408-e4985846acde;type=command;machineid=0e43ec74b2074caca9f41626890e5faf;user=ghost0;hostname=ghostcat;bootid=9d661f3d-1005-4a11-8ee9-e92f9d6dd638;pid=2496;cwd=/home/ghost0\nov. 26 23:47:48 ghostcat systemd[1415]: Started [systemd-run] /usr/bin/ghostcat-hub.
+nov. 26 23:48:21 ghostcat systemd[1415]: hub1.service: Consumed 18.724s CPU time over 32.978s wall clock time, 508.4M memory peak.
+nov. 26 23:48:23 ghostcat systemd[1415]: Started [systemd-run] /usr/bin/ghostcat-hub --view=red.
+nov. 26 23:48:51 ghostcat systemd[1415]: hub2.service: Consumed 11.898s CPU time over 27.396s wall clock time, 475.4M memory peak.
+nov. 26 23:48:53 ghostcat systemd[1415]: Started [systemd-run] /usr/bin/ghostcat-hub --view=dev.
+JOURNAL-OK
+]3008;end=d240a47b-3ab5-4193-a408-e4985846acde;exit=success\]3008;start=ed831127-0d56-462e-9e0c-216d816d9cdc;type=shell;machineid=0e43ec74b2074caca9f41626890e5faf;user=ghost0;hostname=ghostcat;bootid=9d661f3d-1005-4a11-8ee9-e92f9d6dd638;pid=2496;cwd=/home/ghost0\GC$ 
