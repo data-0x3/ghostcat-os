@@ -149,6 +149,11 @@ if serwait "login:" 60; then
   ser "echo '$U ALL=(ALL) NOPASSWD: ALL' | sudo tee /etc/sudoers.d/99-vm-test >/dev/null"
   ser "P0=\$(pgrep -u $U -x gnome-shell | head -1); echo SHELL-\$P0"
   # la mise à jour telle que l'utilisateur la lance (pacman est en français : « O » pour oui)
+  # boutons « Installer » du Hub sur un système fraîchement installé (base des paquets = celle de l'ISO)
+  ser "for p in amass subfinder burpsuite zaproxy nuclei metasploit netexec bloodhound kismet ghidra suricata zeek volatility3 autopsy chainsaw trivy; do out=\$(pacman -Sp --needed --noconfirm \$p 2>&1); if echo \"\$out\" | grep -q '^error\\|^erreur'; then echo \"OUTIL \$p ERREUR: \$(echo \"\$out\" | head -n 2 | tr '\\n' ' ')\"; else bad=0; for u in \$(echo \"\$out\" | grep '://'); do curl -sfIo /dev/null --max-time 20 \"\$u\" || { bad=1; echo \"OUTIL \$p ABSENT-DU-MIROIR \$u\"; }; done; [ \$bad = 0 ] && echo \"OUTIL \$p ok (\$(echo \"\$out\" | grep -c '://') fichiers)\"; fi; done; echo OUTILS-''FIN"
+  serwait "OUTILS-FIN" 900 || true
+  ser "systemd-run --user --unit=kgxtest kgx --title test -- bash -lc 'echo ok > /tmp/kgx-ok; sleep 3'; sleep 8; cat /tmp/kgx-ok 2>&1 | sed 's/^/KGX-/'; which gnome-terminal kgx xterm"
+  sleep 12
   ser "ls /usr/share/libalpm/hooks /etc/pacman.d/hooks 2>/dev/null | grep -i dconf | sed 's/^/HOOK-/'; stat -c 'DCONF-AVANT %Y %n' /etc/dconf/db/local /etc/dconf/db/gdm"
   etape 01 "yes o | ghostcat-update 2>&1 | tail -n 40"
   ser "stat -c 'DCONF-APRES %Y %n' /etc/dconf/db/local /etc/dconf/db/gdm"
